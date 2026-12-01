@@ -1,4 +1,4 @@
-# E-Commerce Microservices Platform
+# E-Commerce Microservices Platform [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/ganchevdimitarg/e-commorce)
 
 A cloud-native e-commerce application built with a microservices architecture using Spring Boot, Spring Cloud, and containerization technologies.
 
